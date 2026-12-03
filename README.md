@@ -27,6 +27,12 @@ defaults write local.mininote inbox "$HOME/path/to/your/vault/Inbox.md"
 
 Then restart the app.
 
+## Download
+
+Prefer not to build it? Download `MiniNote.zip` from the [latest release](https://github.com/GiuseppeSavoia/low-ram-note/releases/latest), unzip it and move `MiniNote.app` to Applications.
+
+The app is not notarized by Apple, so the first time macOS blocks it: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. Building from source (below) avoids this.
+
 ## Install
 
 Requires macOS 13+ on Apple Silicon and the Xcode Command Line Tools (`xcode-select --install`).
